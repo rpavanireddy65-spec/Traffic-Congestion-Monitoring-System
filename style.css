@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #222;
+}
+
+header {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.welcome {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#clock {
+    margin-top: 12px;
+    color: #087cba;
+    font-weight: bold;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.card h1 {
+    color: #087cba;
+    margin: 15px 0;
+    font-size: 35px;
+}
+
+.road-section,
+.alerts,
+.info {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.road-section h2,
+.alerts h2,
+.info h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.road-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.road-card {
+    padding: 20px;
+    border-radius: 10px;
+    background: #f4f7fa;
+    border-left: 6px solid #2196f3;
+}
+
+.road-card h3 {
+    margin-bottom: 12px;
+}
+
+.road-card p {
+    margin: 10px 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.low {
+    background: #16a34a;
+}
+
+.medium {
+    background: #e99a00;
+}
+
+.high {
+    background: #dc2626;
+}
+
+.progress {
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 10px;
+    background: #2196f3;
+}
+
+.alert-item {
+    padding: 15px;
+    margin: 10px 0;
+    background: #fff0f0;
+    border-left: 5px solid red;
+    border-radius: 6px;
+}
+
+.safe {
+    background: #e8f8ed;
+    border-left: 5px solid green;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.info p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}

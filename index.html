@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Congestion Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚦 Traffic Monitoring System</h1>
+    <p>Smart City Traffic Congestion Dashboard</p>
+</header>
+
+<div class="container">
+
+    <section class="welcome">
+        <h2>Traffic Overview</h2>
+        <p>Monitor road traffic and identify congestion.</p>
+        <div id="clock"></div>
+    </section>
+
+    <section class="stats">
+
+        <div class="card">
+            <h3>Total Vehicles</h3>
+            <h1 id="vehicles">0</h1>
+            <p>Currently detected</p>
+        </div>
+
+        <div class="card">
+            <h3>Congested Roads</h3>
+            <h1 id="congested">0</h1>
+            <p>High traffic density</p>
+        </div>
+
+        <div class="card">
+            <h3>Monitored Roads</h3>
+            <h1 id="roads">0</h1>
+            <p>Active monitoring</p>
+        </div>
+
+        <div class="card">
+            <h3>Average Traffic</h3>
+            <h1 id="average">0%</h1>
+            <p>Traffic density</p>
+        </div>
+
+    </section>
+
+    <section class="road-section">
+
+        <h2>🛣️ Road Traffic Status</h2>
+
+        <input type="text"
+               id="search"
+               placeholder="Search road name..."
+               oninput="displayRoads()">
+
+        <div id="roadContainer" class="road-grid">
+            Loading traffic data...
+        </div>
+
+    </section>
+
+    <section class="alerts">
+
+        <h2>🚨 Traffic Alerts</h2>
+
+        <div id="alertContainer">
+            No alerts available.
+        </div>
+
+    </section>
+
+    <section class="info">
+        <h2>About This Project</h2>
+
+        <p>
+            This system monitors traffic congestion using vehicle
+            density information. It identifies busy roads and
+            displays traffic alerts to help improve traffic management.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>Traffic Congestion Monitoring System | Smart City Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
